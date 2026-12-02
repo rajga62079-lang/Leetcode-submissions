@@ -10,11 +10,10 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        if(head == null)return null;
-        if(head.next == null) return head;
+        
+        ListNode current = head;
         ListNode previous = null;
         ListNode forward = null;
-        ListNode current = head;
         while(current != null){
             forward = current.next;
             current.next = previous;
