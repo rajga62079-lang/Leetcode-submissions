@@ -19,4 +19,16 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
+## Array
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Two Pointers
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
