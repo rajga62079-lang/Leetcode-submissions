@@ -38,4 +38,12 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
