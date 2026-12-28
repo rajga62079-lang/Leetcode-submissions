@@ -6,16 +6,19 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 ## Tree
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
@@ -37,6 +40,7 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 ## Math
 |  |
@@ -46,4 +50,8 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0319-bulb-switcher) |
+## Linked List
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 <!---LeetCode Topics End-->
