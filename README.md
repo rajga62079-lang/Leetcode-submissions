@@ -35,6 +35,7 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Two Pointers
 |  |
 | ------- |
