@@ -39,6 +39,7 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1768-merge-strings-alternately](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
 | ------- |
@@ -65,4 +66,8 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0113-path-sum-ii) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
