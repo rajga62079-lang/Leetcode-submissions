@@ -54,6 +54,7 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/0319-bulb-switcher) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Brainteaser
 |  |
 | ------- |
@@ -69,5 +70,14 @@ My LeetCode solutions, mostly in Java, with some Python and C++.
 ## String
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/rajga62079-lang/Leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
